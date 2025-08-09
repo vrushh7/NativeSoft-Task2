@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog - Your Personal Space</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Simple Blog</h1>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#blog" class="nav-link">Blog</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Main Content -->
+                <section class="main-content">
+                    <div class="hero-section">
+                        <div class="hero-content">
+                            <h2>Welcome to Our Creative Blog</h2>
+                            <p>Discover amazing stories, insights, and experiences shared by our passionate community of writers and creators.</p>
+                            <div class="hero-stats">
+                                <div class="stat">
+                                    <span class="stat-number">150+</span>
+                                    <span class="stat-label">Articles</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">25k+</span>
+                                    <span class="stat-label">Readers</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">500+</span>
+                                    <span class="stat-label">Comments</span>
+                                </div>
+                            </div>
+                            <button class="hero-cta">Start Reading</button>
+                        </div>
+                    </div>
+
+                    <!-- Featured Post Section -->
+                    <section class="featured-post">
+                        <h3 class="section-title">Featured Article</h3>
+                        <div class="featured-card">
+                            <div class="featured-image">
+                                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Featured Article" loading="lazy">
+                            </div>
+                            <div class="featured-content">
+                                <div class="featured-badge">Featured</div>
+                                <h4>The Future of Web Development: Trends to Watch in 2025</h4>
+                                <p>Explore the cutting-edge technologies and methodologies that are reshaping how we build websites and applications. From AI integration to new framework paradigms, discover what's coming next in the world of web development.</p>
+                                <div class="featured-meta">
+                                    <span class="author">By Sarah Chen</span>
+                                    <span class="date">August 8, 2025</span>
+                                    <span class="read-time">12 min read</span>
+                                </div>
+                                <button class="read-more-btn featured-btn">Read Full Article</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Blog Posts Section -->
+                    <section class="blog-posts" id="blog">
+                        <h3 class="section-title">Latest Posts</h3>
+                        <div class="posts-grid">
+                            <article class="post-card">
+                                <div class="post-image">
+                                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Web Development" loading="lazy">
+                                    <div class="post-category">Tutorial</div>
+                                </div>
+                                <div class="post-content">
+                                    <h4 class="post-title">Getting Started with Web Development</h4>
+                                    <p class="post-summary">Learn the fundamentals of web development and start your journey into creating amazing websites and applications. Master HTML, CSS, and JavaScript from scratch.</p>
+                                    <div class="post-meta">
+                                        <div class="author-info">
+                                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=40&q=80" alt="Author" class="author-avatar">
+                                            <span class="author-name">Rahul</span>
+                                        </div>
+                                        <div class="post-details">
+                                            <span class="post-date">August 5, 2025</span>
+                                            <span class="read-time">5 min read</span>
+                                        </div>
+                                    </div>
+                                    <button class="read-more-btn">Read More</button>
+                                </div>
+                            </article>
+
+                            <article class="post-card">
+                                <div class="post-image">
+                                    <img src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Responsive Design" loading="lazy">
+                                    <div class="post-category">Design</div>
+                                </div>
+                                <div class="post-content">
+                                    <h4 class="post-title">Responsive Design Best Practices</h4>
+                                    <p class="post-summary">Discover the key principles and techniques for creating websites that look great on all devices and screen sizes. Learn about breakpoints, flexible grids, and mobile-first design.</p>
+                                    <div class="post-meta">
+                                        <div class="author-info">
+                                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=40&q=80" alt="Author" class="author-avatar">
+                                            <span class="author-name">Emma Wilson</span>
+                                        </div>
+                                        <div class="post-details">
+                                            <span class="post-date">August 3, 2025</span>
+                                            <span class="read-time">7 min read</span>
+                                        </div>
+                                    </div>
+                                    <button class="read-more-btn">Read More</button>
+                                </div>
+                            </article>
+
+                            <article class="post-card">
+                                <div class="post-image">
+                                    <img src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="JavaScript" loading="lazy">
+                                    <div class="post-category">Programming</div>
+                                </div>
+                                <div class="post-content">
+                                    <h4 class="post-title">JavaScript Fundamentals</h4>
+                                    <p class="post-summary">Master the core concepts of JavaScript programming language and build interactive web applications. From variables to functions and beyond.</p>
+                                    <div class="post-meta">
+                                        <div class="author-info">
+                                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=40&q=80" alt="Author" class="author-avatar">
+                                            <span class="author-name">Mike Rodriguez</span>
+                                        </div>
+                                        <div class="post-details">
+                                            <span class="post-date">August 1, 2025</span>
+                                            <span class="read-time">6 min read</span>
+                                        </div>
+                                    </div>
+                                    <button class="read-more-btn">Read More</button>
+                                </div>
+                            </article>
+
+                            <article class="post-card">
+                                <div class="post-image">
+                                    <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="CSS Grid vs Flexbox" loading="lazy">
+                                    <div class="post-category">CSS</div>
+                                </div>
+                                <div class="post-content">
+                                    <h4 class="post-title">CSS Grid vs Flexbox</h4>
+                                    <p class="post-summary">Understanding when to use CSS Grid and when to use Flexbox for creating modern web layouts. Complete guide with practical examples.</p>
+                                    <div class="post-meta">
+                                        <div class="author-info">
+                                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=40&q=80" alt="Author" class="author-avatar">
+                                            <span class="author-name">Lisa Park</span>
+                                        </div>
+                                        <div class="post-details">
+                                            <span class="post-date">July 30, 2025</span>
+                                            <span class="read-time">4 min read</span>
+                                        </div>
+                                    </div>
+                                    <button class="read-more-btn">Read More</button>
+                                </div>
+                            </article>
+
+                            <article class="post-card">
+                                <div class="post-image">
+                                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="UI/UX Design" loading="lazy">
+                                    <div class="post-category">Design</div>
+                                </div>
+                                <div class="post-content">
+                                    <h4 class="post-title">Modern UI/UX Design Principles</h4>
+                                    <p class="post-summary">Explore the fundamental principles of user interface and user experience design. Learn how to create intuitive and engaging digital experiences.</p>
+                                    <div class="post-meta">
+                                        <div class="author-info">
+                                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=40&q=80" alt="Author" class="author-avatar">
+                                            <span class="author-name">David Kim</span>
+                                        </div>
+                                        <div class="post-details">
+                                            <span class="post-date">July 28, 2025</span>
+                                            <span class="read-time">8 min read</span>
+                                        </div>
+                                    </div>
+                                    <button class="read-more-btn">Read More</button>
+                                </div>
+                            </article>
+
+                            <article class="post-card">
+                                <div class="post-image">
+                                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="API Development" loading="lazy">
+                                    <div class="post-category">Backend</div>
+                                </div>
+                                <div class="post-content">
+                                    <h4 class="post-title">Building RESTful APIs</h4>
+                                    <p class="post-summary">Learn how to design and build robust RESTful APIs. Best practices for authentication, data validation, and error handling.</p>
+                                    <div class="post-meta">
+                                        <div class="author-info">
+                                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=40&q=80" alt="Author" class="author-avatar">
+                                            <span class="author-name">Alex Thompson</span>
+                                        </div>
+                                        <div class="post-details">
+                                            <span class="post-date">July 25, 2025</span>
+                                            <span class="read-time">10 min read</span>
+                                        </div>
+                                    </div>
+                                    <button class="read-more-btn">Read More</button>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+                </section>
+
+                <!-- Sidebar -->
+                <aside class="sidebar" id="sidebar">
+                    <div class="sidebar-toggle" id="sidebar-toggle">
+                        <span class="toggle-text">Toggle Sidebar</span>
+                        <span class="toggle-icon">→</span>
+                    </div>
+                    
+                    <div class="sidebar-content" id="sidebar-content">
+                        <div class="widget">
+                            <h4 class="widget-title">About Me</h4>
+                            <p>Welcome to my blog! I'm passionate about web development and love sharing knowledge with the community.</p>
+                        </div>
+
+                        <div class="widget">
+                            <h4 class="widget-title">Categories</h4>
+                            <ul class="category-list">
+                                <li><a href="#" class="category-link">Web Development <span class="post-count">(12)</span></a></li>
+                                <li><a href="#" class="category-link">JavaScript <span class="post-count">(8)</span></a></li>
+                                <li><a href="#" class="category-link">CSS <span class="post-count">(6)</span></a></li>
+                                <li><a href="#" class="category-link">Design <span class="post-count">(4)</span></a></li>
+                                <li><a href="#" class="category-link">Tutorials <span class="post-count">(10)</span></a></li>
+                            </ul>
+                        </div>
+
+                        <div class="widget">
+                            <h4 class="widget-title">Recent Posts</h4>
+                            <ul class="recent-posts">
+                                <li class="recent-post">
+                                    <a href="#" class="recent-post-link">
+                                        <span class="recent-post-title">Getting Started with Web Development</span>
+                                        <span class="recent-post-date">Aug 5, 2025</span>
+                                    </a>
+                                </li>
+                                <li class="recent-post">
+                                    <a href="#" class="recent-post-link">
+                                        <span class="recent-post-title">Responsive Design Best Practices</span>
+                                        <span class="recent-post-date">Aug 3, 2025</span>
+                                    </a>
+                                </li>
+                                <li class="recent-post">
+                                    <a href="#" class="recent-post-link">
+                                        <span class="recent-post-title">JavaScript Fundamentals</span>
+                                        <span class="recent-post-date">Aug 1, 2025</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="widget">
+                            <h4 class="widget-title">Tags</h4>
+                            <div class="tag-cloud">
+                                <a href="#" class="tag">HTML</a>
+                                <a href="#" class="tag">CSS</a>
+                                <a href="#" class="tag">JavaScript</a>
+                                <a href="#" class="tag">React</a>
+                                <a href="#" class="tag">Design</a>
+                                <a href="#" class="tag">Tutorial</a>
+                                <a href="#" class="tag">Frontend</a>
+                                <a href="#" class="tag">Backend</a>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Simple Blog</h4>
+                    <p>Sharing knowledge and experiences in web development and design.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">JavaScript</a></li>
+                        <li><a href="#">CSS</a></li>
+                        <li><a href="#">Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Simple Blog. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
